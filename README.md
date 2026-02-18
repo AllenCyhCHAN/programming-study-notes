@@ -2,9 +2,9 @@
 
 A collection of programming study notes, concepts, and resources.
 
-## Structure
+This repo marks my journey in browsing different programming/ tech related articles. 
 
-This repository contains organized notes on various programming topics, languages, and concepts.
+I cant guarantee its readable but I might ask cursor to organise it. but anyways, hope this repo can relieve my imposter syndrome as a software engineer from business school. 
 
 ## Topics Covered
 
@@ -13,4 +13,4 @@ This repository contains organized notes on various programming topics, language
 
 ## Contributing
 
-Feel free to add your own notes and resources!
+Feel free to add your own notes and resources! (with a pr tho)
