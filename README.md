@@ -8,7 +8,8 @@ This repository contains organized notes on various programming topics, language
 
 ## Topics Covered
 
-- Coming soon...
+- [JavaScript (ECMAScript)](./javascript.md)
+- [TypeScript](./typescript.md)
 
 ## Contributing
 
