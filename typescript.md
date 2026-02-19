@@ -40,6 +40,12 @@
 - **Optional chaining** `?.` — short-circuit when value is `null`/`undefined`
 - **Nullish coalescing** `??` — fallback only when `null` or `undefined` (unlike `||` which skips falsy values like `0` or `""`)
 
+## Type Guards
+
+An expression that narrows a union type via runtime checks. Built-in: `typeof`, `instanceof`, `in`. User-defined: `x is Fish` (type predicate) — e.g. `function isFish(pet: Fish | Bird): pet is Fish { return (pet as Fish).swim !== undefined; }`.
+
+[Ref: Advanced Types — TypeScript Handbook](https://www.typescriptlang.org/docs/handbook/advanced-types.html)
+
 ## Exhaustive Checking
 
 Use `never` in switch/if-else to ensure all cases are handled:

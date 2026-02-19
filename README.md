@@ -8,6 +8,7 @@ I cant guarantee its readable but I might ask cursor to organise it. but anyways
 
 ## Topics Covered
 
+- [Java](./java.md)
 - [JavaScript (ECMAScript)](./javascript.md)
 - [TypeScript](./typescript.md)
 
