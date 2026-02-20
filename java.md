@@ -30,3 +30,11 @@ void palindromes(String candidate) {
 Requires `junit-jupiter-params` in addition to core JUnit 5.
 
 **Ref:** [Guide to JUnit 5 Parameterized Tests | Baeldung](https://www.baeldung.com/parameterized-tests-junit-5)
+
+## Garbage Collection (GC)
+
+JVM reclaims heap memory for objects with no references. **Young generation** (Eden + Survivor) for short-lived objects; **Old generation** (Tenured) for long-lived. Common collectors: Serial, Parallel (throughput), CMS (low pause, deprecated), **G1** (default in many JDKs), ZGC / Shenandoah (low-latency). Tuning: heap size (`-Xmx`/`-Xms`), GC choice (`-XX:+UseG1GC`), logs (`-Xlog:gc*`).
+
+## Buffering in I/O
+
+**BufferedInputStream / BufferedOutputStream** (and **BufferedReader / BufferedWriter** for text) wrap a raw stream and use an in-memory buffer. Reads/writes go through the buffer instead of the OS one-by-one, reducing system calls and improving throughput. Flush when you need data written immediately (e.g. before closing or after critical writes). Use when doing sequential read/write of larger data.

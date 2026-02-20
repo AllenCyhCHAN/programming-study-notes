@@ -10,6 +10,8 @@ I cant guarantee its readable but I might ask cursor to organise it. but anyways
 
 - [Java](./java.md)
 - [JavaScript (ECMAScript)](./javascript.md)
+- [Linux / Shell script](./linux-shell.md)
+- [Other notes (gotchas)](./other-notes.md)
 - [TypeScript](./typescript.md)
 
 ## Contributing
